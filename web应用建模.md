@@ -5,15 +5,18 @@
 ## web应用建模
 ### 功能需求建模：
 ### 用例图：
-![](sky/用例图.png)
+![](http://a1.qpic.cn/psb?/V11vwVKC2bpiQZ/0JwRhqiGEZo.QufpG6.2fvAZ52Lp.zqeJRZ5akB6SOs!/m/dGABAAAAAAAAnull&bo=OgICAgAAAAADBxo!&rf=photolist&t=5)
 ### 活动图：
-![](sky/活动图.png)
+![](http://a1.qpic.cn/psb?/V11vwVKC2bpiQZ/vzN1p5BlzPRLXSeUJhfzIwt67uIhTHVNgAGeJXy4fxE!/m/dAgAAAAAAAAAnull&bo=yAK8AQAAAAADB1U!&rf=photolist&t=5)
 
 ### 内容建模：
 ### 类图：
-![](sky/类图.png)
+![](http://a1.qpic.cn/psb?/V11vwVKC2bpiQZ/qNBf3T.ZkTSVLVyF7KLGYwHiDyd*.97Wps5bdFoj0hM!/m/dAgAAAAAAAAAnull&bo=QAKrAQAAAAADB8o!&rf=photolist&t=5)
 ### 状态图：
-![](sky/状态图.png)
+![](http://a4.qpic.cn/psb?/V11vwVKC2bpiQZ/YWHzUwCJq2H67VPDQt*VMMPQfdirENf5vtELR6JC5PY!/m/dAMAAAAAAAAAnull&bo=eAK8AQAAAAADB.U!&rf=photolist&t=5)
 
 ### 超文本建模：
-![](sky/超文本图.png)
+![](http://a3.qpic.cn/psb?/V11vwVKC2bpiQZ/HlR*MHujU*TgEGDSOMA4sd8pK4aMzxtmoEJUpgMQKHw!/m/dJIAAAAAAAAAnull&bo=ewK9AQAAAAADB.c!&rf=photolist&t=5)
+### 展示建模：
+### 序列图：
+![](http://a1.qpic.cn/psb?/V11vwVKC2bpiQZ/.2bEEMZiDL0jQTrc4VeNq4Nxs7pwsIfH9i4me*GXIzc!/m/dGABAAAAAAAAnull&bo=YQLIAQAAAAADB4g!&rf=photolist&t=5)
